@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════
+   🎨 THEME — sirf yahan se colors change karo
+   ═══════════════════════════════════════════ */
+:root {
+  /* Primary — Teal */
+  --color-primary: #0d9488;
+  /* teal-600                  */
+  --color-primary-light: #2dd4bf;
+  /* teal-400 — hover/focus    */
+  --color-primary-glow: #99f6e4;
+  /* teal-200 — glows/text     */
+  --color-primary-dim: rgba(13, 148, 136, 0.25);
+  /* blobs/overlays */
+
+  /* Secondary — Cyan / Sky */
+  --color-secondary: #0891b2;
+  /* cyan-600                  */
+  --color-secondary-dim: rgba(8, 145, 178, 0.20);
+
+  /* Accent — Indigo (no purple, no pink) */
+  --color-accent: #3b82f6;
+  /* blue-500                  */
+  --color-accent-dim: rgba(59, 130, 246, 0.15);
+
+  /* App background — deep navy */
+  --color-bg: #020b12;
+  --color-bg-panel: #040f1a;
+  --color-bg-focused: rgba(2, 20, 30, 0.95);
+  --color-bg-input: rgba(255, 255, 255, 0.04);
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  /* Text */
+  --color-text: #f0fdfa;
+  /* teal-50                   */
+  --color-text-muted: #94a3b8;
+  /* slate-400                 */
+  --color-text-faint: #475569;
+  /* slate-600                 */
+
+  /* Gradients */
+  --gradient-btn: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 50%, var(--color-primary) 100%);
+  --gradient-text: linear-gradient(135deg, var(--color-primary-glow), #bae6fd);
+  --gradient-border: linear-gradient(135deg, var(--color-primary), var(--color-secondary), var(--color-primary), var(--color-accent));
+}
+
+
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes btnGradient {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes borderSpin {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes orbitSpin {
+  from {
+    transform: scale(1.4) rotate(0deg);
+  }
+
+  to {
+    transform: scale(1.4) rotate(360deg);
+  }
+}
+
+@keyframes orbitDot {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg) translateX(56px);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(360deg) translateX(56px);
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  33% {
+    transform: translateY(-18px) rotate(8deg);
+  }
+
+  66% {
+    transform: translateY(-10px) rotate(-5deg);
+  }
+}
+
+.animate-float {
+  animation: float calc(4s + var(--i, 0) * 1.3s) ease-in-out infinite;
+}
